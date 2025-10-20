@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+.gradle/
+.cxx/
+.externalNativeBuild/
+
+# Local configuration
+local.properties
+*.log
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# Version Catalog (keep this tracked)
+!gradle/libs.versions.toml
+
+# Captures
+captures/
+
+# Generated files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.keystore
+*.jks
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+*.DS_Store
+
+# Misc
+*.orig
+*.bak
+
+# Kotlin build cache
+buildSrc/.gradle/

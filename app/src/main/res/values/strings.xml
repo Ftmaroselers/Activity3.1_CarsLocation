@@ -1,0 +1,23 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">Parked Car Finder</string>
+
+    <!-- Google Maps API key (make sure to replace with your real key in google_maps_api.xml) -->
+    <string name="google_maps_key" templateMergeStrategy="preserve">
+         AIzaSyD6DD3UA4Wx2amyshSjUFLDv6Anq-mjxRY
+    </string>
+
+    <!-- Button text -->
+    <string name="btn_park_here">I’m parked here</string>
+
+    <!-- Permission rationale dialog -->
+    <string name="permission_title">Location Permission Needed</string>
+    <string name="permission_message">
+        This app needs your location to show where your car is parked.
+    </string>
+    <string name="ok">OK</string>
+
+    <!-- Marker title -->
+    <string name="marker_title">My Parked Car</string>
+    <string name="question">Where’s my car?</string>
+</resources>
